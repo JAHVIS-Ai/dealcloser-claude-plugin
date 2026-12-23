@@ -28,8 +28,9 @@ The connector address is `https://mcp.dealcloserautopilot.com/mcp`.
 ## Safety
 
 - DealCloser checks every message Claude writes against its hard limits (honesty, links, placeholders, length) and applies your daily limits, sending hours and opt-outs.
-- Each campaign decides whether you approve Claude's messages first. New campaigns start on "review every message".
-- Claude asks before it sends, publishes or changes anything.
+- Each campaign Claude writes for has its own approval setting. New ones start on "review every message": messages wait in your DealCloser review queue until you approve them. You can turn that off per campaign.
+- `/dealcloser:run` does not ask about each message. It sends the messages that are due, except in campaigns that hold them for your review. Use `/dealcloser:draft` to keep every message for review.
+- For other changes, such as starting a campaign or scheduling a post, the plugin tells Claude to get your OK first. Claude follows that as an instruction; DealCloser does not enforce it.
 
 ## Commands
 
@@ -67,4 +68,4 @@ You can also ask in plain words, for example "Do my DealCloser messaging" or "Wh
 
 support@dealcloserautopilot.com. Privacy policy: https://dealcloserautopilot.com/privacy.html
 
-Version 1.3.1.
+Version 1.3.2.
