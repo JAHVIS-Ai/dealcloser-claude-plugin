@@ -1,0 +1,13 @@
+{
+  "name": "dealcloser",
+  "displayName": "DealCloser",
+  "description": "Run DealCloser Autopilot from Claude: LinkedIn messaging, replies, reviews, lead research, learning and content, through the DealCloser connector.",
+  "version": "1.3.0",
+  "author": {
+    "name": "DealCloser Autopilot",
+    "url": "https://dealcloserautopilot.com"
+  },
+  "homepage": "https://dealcloserautopilot.com",
+  "privacyPolicyUrl": "https://dealcloserautopilot.com/privacy.html",
+  "license": "MIT"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "dealcloser",
+  "owner": {
+    "name": "DealCloser Autopilot"
+  },
+  "description": "The DealCloser plugin for Claude.",
+  "plugins": [
+    {
+      "name": "dealcloser",
+      "source": "./dealcloser",
+      "description": "Run DealCloser Autopilot from Claude: LinkedIn messaging, replies, reviews, lead research, learning and content, through the DealCloser connector."
+    }
+  ]
+}
