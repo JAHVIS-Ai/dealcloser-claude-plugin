@@ -67,4 +67,4 @@ You can also ask in plain words, for example "Do my DealCloser messaging" or "Wh
 
 support@dealcloserautopilot.com. Privacy policy: https://dealcloserautopilot.com/privacy.html
 
-Version 1.3.0.
+Version 1.3.1.
